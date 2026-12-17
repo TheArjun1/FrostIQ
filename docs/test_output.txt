@@ -1,0 +1,102 @@
+test_post_readings (test_features.DeviceHttp.test_post_readings) ... ok
+test_admin_only_routes (test_features.DeviceKeys.test_admin_only_routes) ... ok
+test_key_lifecycle (test_features.DeviceKeys.test_key_lifecycle) ... ok
+test_key_only_works_for_its_own_device (test_features.DeviceKeys.test_key_only_works_for_its_own_device) ... ok
+test_lambda_route_needs_no_user_but_needs_key (test_features.DeviceKeys.test_lambda_route_needs_no_user_but_needs_key) ... ok
+test_humidity_gap_restarts_timer (test_features.Humidity.test_humidity_gap_restarts_timer) ... ok
+test_rule_can_be_disabled_and_validated (test_features.Humidity.test_rule_can_be_disabled_and_validated) ... ok
+test_short_humidity_blip_is_ignored (test_features.Humidity.test_short_humidity_blip_is_ignored) ... ok
+test_sustained_high_humidity_opens_incident_and_clears (test_features.Humidity.test_sustained_high_humidity_opens_incident_and_clears) ... ok
+test_humid_scenario_end_to_end (test_features.TimeFilterAndSensors.test_humid_scenario_end_to_end) ... ok
+test_simulated_sensor_is_labelled (test_features.TimeFilterAndSensors.test_simulated_sensor_is_labelled) ... ok
+test_time_filter (test_features.TimeFilterAndSensors.test_time_filter) ... ok
+test_config_validation (test_frostiq.Behaviour.test_config_validation) ... ok
+test_csv_and_pagination (test_frostiq.Behaviour.test_csv_and_pagination) ... ok
+test_escalation_once (test_frostiq.Behaviour.test_escalation_once) ... /usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bed40>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bee30>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bef20>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bf100>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bf010>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bf6a0>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bf790>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bf880>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bf970>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bfa60>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bfd30>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8608e0040>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8609bfb50>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/json/encoder.py:254: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc8608e0220>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_human_workflow (test_frostiq.Behaviour.test_human_workflow) ... ok
+test_hysteresis_and_recovery (test_frostiq.Behaviour.test_hysteresis_and_recovery) ... ok
+test_low_temperature_excursion (test_frostiq.Behaviour.test_low_temperature_excursion) ... ok
+test_sensor_fault_is_not_an_excursion (test_frostiq.Behaviour.test_sensor_fault_is_not_an_excursion) ... ok
+test_http_requires_group (test_frostiq.LambdaHandlers.test_http_requires_group) ... ok
+test_ingest_event_shape (test_frostiq.LambdaHandlers.test_ingest_event_shape) ... {"device": "frostiq-dev-001", "status": "accepted", "events": []}
+ok
+test_01_normal_readings (test_frostiq.MandatoryScenarios.test_01_normal_readings) ... ok
+test_02_above_limit_single_reading_waits_for_persistence (test_frostiq.MandatoryScenarios.test_02_above_limit_single_reading_waits_for_persistence) ... ok
+test_03_sustained_excursion (test_frostiq.MandatoryScenarios.test_03_sustained_excursion) ... ok
+test_04_short_excursion_recovers (test_frostiq.MandatoryScenarios.test_04_short_excursion_recovers) ... ok
+test_05_gradual_warming (test_frostiq.MandatoryScenarios.test_05_gradual_warming) ... ok
+test_06_sudden_spike_flagged_and_critical (test_frostiq.MandatoryScenarios.test_06_sudden_spike_flagged_and_critical) ... ok
+test_07_missing_readings_not_counted_as_exposure (test_frostiq.MandatoryScenarios.test_07_missing_readings_not_counted_as_exposure) ... ok
+test_08_device_disconnection_and_return (test_frostiq.MandatoryScenarios.test_08_device_disconnection_and_return) ... ok
+test_09_duplicate_messages (test_frostiq.MandatoryScenarios.test_09_duplicate_messages) ... ok
+test_10_out_of_order_messages (test_frostiq.MandatoryScenarios.test_10_out_of_order_messages) ... ok
+test_11_invalid_payloads (test_frostiq.MandatoryScenarios.test_11_invalid_payloads) ... ok
+test_12_unauthorised_requests (test_frostiq.MandatoryScenarios.test_12_unauthorised_requests) ... ok
+test_13_database_failure_then_retry (test_frostiq.MandatoryScenarios.test_13_database_failure_then_retry) ... ok
+test_14_notification_failure_keeps_incident (test_frostiq.MandatoryScenarios.test_14_notification_failure_keeps_incident) ... ok
+test_15_concurrent_devices (test_frostiq.MandatoryScenarios.test_15_concurrent_devices) ... ok
+test_01_normal_readings (test_frostiq.OnDynamoAdapter.test_01_normal_readings) ... ok
+test_02_above_limit_single_reading_waits_for_persistence (test_frostiq.OnDynamoAdapter.test_02_above_limit_single_reading_waits_for_persistence) ... ok
+test_03_sustained_excursion (test_frostiq.OnDynamoAdapter.test_03_sustained_excursion) ... ok
+test_04_short_excursion_recovers (test_frostiq.OnDynamoAdapter.test_04_short_excursion_recovers) ... ok
+test_05_gradual_warming (test_frostiq.OnDynamoAdapter.test_05_gradual_warming) ... ok
+test_06_sudden_spike_flagged_and_critical (test_frostiq.OnDynamoAdapter.test_06_sudden_spike_flagged_and_critical) ... ok
+test_07_missing_readings_not_counted_as_exposure (test_frostiq.OnDynamoAdapter.test_07_missing_readings_not_counted_as_exposure) ... ok
+test_08_device_disconnection_and_return (test_frostiq.OnDynamoAdapter.test_08_device_disconnection_and_return) ... ok
+test_09_duplicate_messages (test_frostiq.OnDynamoAdapter.test_09_duplicate_messages) ... ok
+test_10_out_of_order_messages (test_frostiq.OnDynamoAdapter.test_10_out_of_order_messages) ... ok
+test_11_invalid_payloads (test_frostiq.OnDynamoAdapter.test_11_invalid_payloads) ... ok
+test_12_unauthorised_requests (test_frostiq.OnDynamoAdapter.test_12_unauthorised_requests) ... ok
+test_13_database_failure_then_retry (test_frostiq.OnDynamoAdapter.test_13_database_failure_then_retry) ... ok
+test_14_notification_failure_keeps_incident (test_frostiq.OnDynamoAdapter.test_14_notification_failure_keeps_incident) ... ok
+test_15_concurrent_devices (test_frostiq.OnDynamoAdapter.test_15_concurrent_devices) ... ok
+test_version_conflict (test_frostiq.OnDynamoAdapter.test_version_conflict) ... ok
+test_login_roles_and_static (test_frostiq.RealHttp.test_login_roles_and_static) ... ok
+test_repeated_failures_lock_out (test_frostiq.RealHttp.test_repeated_failures_lock_out) ... ok
+
+----------------------------------------------------------------------
+Ran 54 tests in 1.887s
+
+OK
