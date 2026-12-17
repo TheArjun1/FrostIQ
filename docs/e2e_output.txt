@@ -1,0 +1,24 @@
+PASS login and dashboard
+PASS started sustained scenario from lab
+PASS excursion incident appeared from simulated readings
+PASS shipment detail with charts
+PASS acknowledged incident
+PASS checklist update in timeline
+PASS condition cleared after recovery, incident still needs a human
+PASS resolved with note
+PASS page shipments
+PASS page devices
+PASS page copilot
+PASS page analytics
+PASS page audit
+PASS page settings
+PASS page twin/SHP-001
+PASS grounded incident summary
+PASS created shipment; HTML input shown as text
+PASS device registered, API key shown once
+PASS API key not shown again after reload
+PASS mobile width without page overflow
+browser errors: []
+server error lines: []
+local alerts: 1
+exit 0

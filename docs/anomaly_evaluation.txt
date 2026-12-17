@@ -1,0 +1,7 @@
+Dataset: synthetic, seeds 1000-1049 (thresholds were tuned on seeds 100-149), 120 readings per run, 2 s interval
+normal             {'tp': 0, 'fp': 0, 'fn': 0, 'tn': 6000, 'precision': 0.0, 'recall': 0.0, 'f1': 0.0, 'false_positive_rate': 0.0}
+spike              {'tp': 450, 'fp': 450, 'fn': 50, 'tn': 5050, 'precision': 0.5, 'recall': 0.9, 'f1': 0.643, 'false_positive_rate': 0.0818}
+short_excursion    {'tp': 150, 'fp': 444, 'fn': 0, 'tn': 5406, 'precision': 0.253, 'recall': 1.0, 'f1': 0.403, 'false_positive_rate': 0.0759}
+sustained          {'tp': 450, 'fp': 0, 'fn': 5050, 'tn': 500, 'precision': 1.0, 'recall': 0.082, 'f1': 0.151, 'false_positive_rate': 0.0}
+gradual_warming    {'tp': 4937, 'fp': 0, 'fn': 513, 'tn': 550, 'precision': 1.0, 'recall': 0.906, 'f1': 0.951, 'false_positive_rate': 0.0}
+ALL                {'tp': 5987, 'fp': 894, 'fn': 5613, 'tn': 17506, 'precision': 0.87, 'recall': 0.516, 'f1': 0.648, 'false_positive_rate': 0.0486}

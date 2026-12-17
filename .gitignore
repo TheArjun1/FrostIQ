@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- FrostIQ project ---
+data/
+certs/
+*.pem
+*.key
+*.db
+.aws-sam/
+samconfig.toml
+firmware/**/config.h
+firmware/config.h

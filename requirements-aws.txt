@@ -1,0 +1,3 @@
+# Only needed to publish simulated readings to AWS IoT Core from your laptop.
+# Local mode (python run.py) needs NO packages.
+paho-mqtt>=2,<3
