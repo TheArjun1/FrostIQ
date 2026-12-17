@@ -138,7 +138,7 @@ Results and the 15 mandatory scenarios: [docs/test-report.md](docs/test-report.m
 - Local mode uses plain HTTP and fixed demo accounts: run it on a trusted network only.
 
 ## 18. Contributors
-[Arjun Pandey](https://github.com/TheArjun1). See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+[Arjun Pandey](https://github.com/TheArjun1)
 
 ## 19. License
 MIT. See [LICENSE](LICENSE).
